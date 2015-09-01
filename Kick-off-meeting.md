@@ -1,5 +1,6 @@
-Date: 2015-09-
-Locale: Szeged, 
+Date: 2015-09-19
+
+Locale: Szeged
 
 Schedule:
 
@@ -32,3 +33,5 @@ Schedule:
 * Prepare summary
 
 -- end --
+
+Contact @szledan for further information.
