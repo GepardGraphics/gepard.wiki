@@ -1,6 +1,6 @@
-Date: 2015-09-19
+Date: 2015-09-19, starting at 10:00 AM
 
-Locale: Szeged
+Location: Szeged
 
 Schedule:
 
