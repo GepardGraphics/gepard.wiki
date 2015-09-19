@@ -66,11 +66,23 @@ private:
 
 ### If conditional statements
 
+In case of one line early return:
+
 ```c++
 if (cond)
     return value;
 // or
 if (cond) {
     return value;
+}
+```
+
+If there is an `else` case, then always use brackets (`{...}`):
+
+```c++
+if (cond) {
+    ...
+} else {
+    ...
 }
 ```
