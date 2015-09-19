@@ -141,4 +141,3 @@ double FloatPoint::area()
     ...
 }
 ```
-
