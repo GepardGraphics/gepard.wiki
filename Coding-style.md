@@ -86,3 +86,59 @@ if (cond) {
     ...
 }
 ```
+
+### The `switch` statement
+
+```c++
+switch (cond) {
+case 1:
+case 2:
+    ...
+    break;
+case 3:
+    ...
+    // Fall through.
+case 4: {
+    ...
+    break;
+}
+default:
+    ...
+    break;
+}
+```
+
+### Loops
+
+```c++
+for (int i = 0; i < n; i++) {
+    ...
+}
+
+for (auto& element : container) {
+    ...
+}
+
+while (cond) {
+    ...
+}
+
+do {
+    ...
+} while (cond);
+```
+
+### Function declarations
+
+```c++
+static inline double min(double& a, double& b) const
+{
+    ...
+}
+
+double FloatPoint::area()
+{
+    ...
+}
+```
+
