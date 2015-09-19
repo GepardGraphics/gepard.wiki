@@ -1,2 +1,2 @@
 # **Meetings**
-* [Kick off meeting](https://github.com/szledan/gepard/wiki/Kick-off-meeting)
+* [Kick off meeting](https://github.com/GepardGraphics/gepard/wiki/Kick-off-meeting)
