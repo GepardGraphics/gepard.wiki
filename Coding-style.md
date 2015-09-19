@@ -1,8 +1,8 @@
-### File naming convention:
+### File naming convention
 
 `gepard-<spec-name>.h/cpp`
 
-### Header and Source files:
+### Header and Source files
 
 The `gepard-example.h`:
 
@@ -34,7 +34,10 @@ The `gepard-example.cpp`:
 
 ```
 
+### Class definitions
+
 ```c++
+
 class FloatPoint {
 public:
     FloatPoint(Float x, Float y)
@@ -50,11 +53,24 @@ public:
     double length() const { return _length; }
     double area() const;
 
-    double re;
-    double im;
+    double x;
+    double y;
+
 protected:
     double _length;
+
 private:
     double _area;
 };
+```
+
+### If conditional statements
+
+```c++
+if (cond)
+    return value;
+// or
+if (cond) {
+    return value;
+}
 ```
