@@ -24,7 +24,7 @@ Attendees: _Gábor Ábrahám_ ([abrhm](https://github.com/abrhm)), _Dániel Bát
   * Some important developer tools we plan to use are _c++11_ and _python 2.7_.
 * Using CI to provide better code
   * We've set up the CI during the meeting.
-  * _Travis CI_: https://travis-ci.org/.
+  * _Travis CI_: https://travis-ci.org/GepardGraphics/gepard.
 * Contribution and review process
   1. Fork the repository, and create a branch with the modification.
     * All commits need to contain a Sign-Off.
