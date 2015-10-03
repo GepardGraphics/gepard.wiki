@@ -47,7 +47,7 @@ public:
 
     double modulus() const
     {
-        return sqrt(x * x + y * y);
+        return sqrt(this->x * this->x + this->y * this->y);
     }
 
     double length() const { return _length; }
