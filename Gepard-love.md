@@ -1,0 +1,1 @@
+We would like to adopt a 'gepard'/cheetah ([Acinonyx jubatus](https://en.wikipedia.org/wiki/Cheetah)) at the Szeged Zoo.
