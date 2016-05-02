@@ -21,7 +21,6 @@ sudo apt-get install cmake \
                      libgles2-mesa-dev \
                      libx11-dev \
                      cppcheck \
-                     libgtest-dev \
                      doxygen \
                      graphviz
 ```
