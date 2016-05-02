@@ -1,4 +1,4 @@
-# Build Dependencies
+# Build dependencies
 * cmake
 * python (> 2.7)
 * graphical back-ends
@@ -11,6 +11,8 @@
 
 * cppcheck
 * google-test
+* doxygen
+  * graphviz
 
 ### Installation on Ubuntu 16.04 LTS:
 ```
@@ -19,5 +21,7 @@ sudo apt-get install cmake \
                      libgles2-mesa-dev \
                      libx11-dev \
                      cppcheck \
-                     libgtest-dev
+                     libgtest-dev \
+                     doxygen \
+                     graphviz
 ```
