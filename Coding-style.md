@@ -14,7 +14,15 @@ The `gepard-example.h`:
 #ifndef GEPARD_EXAMPLE_H
 #define GEPARD_EXAMPLE_H
 
+namespace gepard {
+namespace example {
+namespace {
+
 ...
+
+} // anonymous
+} // namespace example
+} // namespace gepard
 
 #endif // GEPARD_EXAMPLE_H
 ```
@@ -140,4 +148,14 @@ double FloatPoint::area()
 {
     ...
 }
+```
+
+### Defines
+
+Please use `GD_` (**G**epar**D**) prefix for every own defines.
+```c++
+#ifdef GD_CRASH
+#undef GD_CRASH
+#endif
+#define GD_CRASH(ARG) ...
 ```
