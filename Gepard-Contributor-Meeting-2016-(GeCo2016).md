@@ -1,4 +1,4 @@
-One year have passed since the project started (Kick-off meeting) so the Gepard Groups is going to hold the anual meeting. 
+One year have passed since the project started (Kick-off meeting) so the Gepard Groups is going to hold the annual meeting. 
 The goal is to present the state of the project in regards of the achieved results and ongoing tasks. Also there are room to discuss implementation issues and made clear the project's workflow. Finally plan ahead for the next year.
 
 ---
