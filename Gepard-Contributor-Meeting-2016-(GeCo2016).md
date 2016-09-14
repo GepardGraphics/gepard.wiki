@@ -4,7 +4,7 @@ The goal is to present the state of the project in regards of the achieved resul
 ---
 * _Date and time_: **2016-09-17, 10:00-18:00**
 
-* _Venue_: **Hungary, Szeged, Tisza Lajos krt. 78.** (Host: [@dbatyai](https://github.com/dbatyai)) ([map](https://www.google.hu/maps/place/Szeged,+Tisza+Lajos+krt.+78,+6720))
+* _Venue_: **Hungary, Szeged, Tisza Lajos krt.** (Host: [@dbatyai](https://github.com/dbatyai))
 
 * _Schedule_:
  * 10:00 Registration and introduction combined with a coffee break
