@@ -1,5 +1,5 @@
 One year have passed since the project started (Kick-off meeting) so the Gepard Groups is going to hold the anual meeting. 
-The goal is to present the state of the project in regards of the achieved results and ongoing tasks. Also there are room to discuss implementation issues, made clear project's workflow. Finally plan ahead for the next year.
+The goal is to present the state of the project in regards of the achieved results and ongoing tasks. Also there are room to discuss implementation issues and made clear the project's workflow. Finally plan ahead for the next year.
 
 ---
 * _Date and time_: **2016-09-17, 10:00-18:00**
