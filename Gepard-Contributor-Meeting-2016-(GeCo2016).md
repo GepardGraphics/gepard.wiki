@@ -21,7 +21,7 @@ After the meeting we will visit the [Bor Tér](http://borter.hu/) (wine festival
 ---
 * _Submission_: If you wish to join to the GeCo please send a mail to szledan@gmail.com. The submission deadline is **2016-09-15**.
 
-**`Title`**: `Registartion to GeCo2016`
+**`Title`**: `Registration to GeCo2016`
 
 **`Body`**:
 ```
