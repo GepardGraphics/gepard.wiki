@@ -1,6 +1,7 @@
 Welcome to the gepard wiki!
 
 # **Meetings**
-* [Kick off meeting](https://github.com/GepardGraphics/gepard/wiki/Kick-off-meeting)
-* [Kick-off meeting Memo](https://github.com/GepardGraphics/gepard/wiki/Kick-off-meeting-memo)
-* [Gepard Contributor Meeting 2016 (GeCo2016)](https://github.com/GepardGraphics/gepard/wiki/Gepard-Contributor-Meeting-2016-(GeCo2016))
+* [Kick off meeting (GeCo2015)](https://github.com/GepardGraphics/gepard/wiki/Kick-off-meeting) (_2015-09-19_)
+ * [Kick-off meeting Memo](https://github.com/GepardGraphics/gepard/wiki/Kick-off-meeting-memo)
+* Gepard Contributor Meeting  (_2016-06-111_)
+* [Gepard Conference 2016 (GeCo2016)](https://github.com/GepardGraphics/gepard/wiki/Gepard-Contributor-Meeting-2016-(GeCo2016)) (_2016-09-17_)
