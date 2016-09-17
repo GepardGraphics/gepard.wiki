@@ -31,7 +31,7 @@ _Reviewer_:
 * Has full responsibility for the project
 * Review mr's in timely manner
 * Only reviewers can nominate
-* 2/3-th of the reviewers agrees without reviewer veto
+* Two-thirds of the reviewers support without reviewer veto
 
 ### Plans for the next year
 * GLES2 (@szledan): see the _Future_ part of [Presentation-of-Gepard-GLES2](https://github.com/GepardGraphics/gepard/wiki/Presentation-of-Gepard-GLES2-(GeCo2016)).
