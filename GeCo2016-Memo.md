@@ -36,8 +36,8 @@ _Reviewer_:
 ### Plans for the next year
 * GLES2 (@szledan): see the _Future_ part of [Presentation-of-Gepard-GLES2](https://github.com/GepardGraphics/gepard/wiki/Presentation-of-Gepard-GLES2-(GeCo2016)).
 * Vulkan (@kkristof):
- * first half: only @kkristof (msc thesis): pipeline; fillRect; drawImage
- * second half: "release" Vulkan :)
+ * first semester: mainly @kkristof (msc thesis): pipeline; fillRect; drawImage
+ * second semester: "release" Vulkan from @kkristof's tyranny :)
 * Build-system (@dbatyai): exception handling; improve building of examples: self CMakeList.txt; travis; cppcheck; vera++;
 * @elecro give constructive criticism for every line; spirv compiler: c api, building shader assembly code (like llvm jit, etc.)
 
