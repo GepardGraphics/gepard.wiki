@@ -41,7 +41,8 @@ _Reviewer_:
 * Build-system (@dbatyai): exception handling; improve building of examples: self CMakeList.txt; travis; cppcheck; vera++;
 * Constructive critical every lines; spirv compiler: c api, building shader assembly code (like llvm jit, etc.)
 
-### Free deiscussion
+### Free discussion & hackathon 
 * SMART pointers: which type of?
 * Own allocation system : usecases?
+* Creating _commiters_ group on GitHub
 
