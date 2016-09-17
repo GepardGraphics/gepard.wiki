@@ -14,4 +14,8 @@ Reviewer
 * Has full responsibility for the project
 * Review mr's in timely manner
 * Only reviewers can nominate
-* 2/3-th of the reviewers agrees without reviewer veto 
+* 2/3-th of the reviewers agrees without reviewer veto
+
+* Next year
+* GLES2: see ...
+* Vulkan: first half: only @kkristof (msc thesis), pipeline, fillRect, drawImage; second half: "release" Vulkan :)
