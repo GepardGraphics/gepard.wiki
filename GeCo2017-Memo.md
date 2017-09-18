@@ -1,0 +1,10 @@
+## Gepard Graphics
+
+**Gepard Conference**,
+Szeged
+2017
+
+Attendees: _Dániel Bátyai_ ([dbatyai](https://github.com/dbatyai)), _Zsolt Borbely_ ([bzsolt](https://github.com/bzsolt)), _Attila Dusnoki_ ([dati91](https://github.com/dati91)) _Kristóf Kosztyó_ ([kkristof](https://github.com/kkristof)), _Szilárd Ledán_ ([szledan](https://github.com/szledan))
+
+---
+
