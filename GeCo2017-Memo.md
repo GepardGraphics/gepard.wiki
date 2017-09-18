@@ -24,4 +24,20 @@ The examples should be written in regard to the new Gepard API, where it should 
 
 This short discussion was about the implementation of the Image class. The attendees agreed on the image implementation should not rely on the Html's image specification. The implementation should be as simple as possible, thus it will contain the dimensions of the image, the image's format, and the raw image data only.
 
-### Webrender (@dati91)
+### WebRender (@dati91)
+
+Attila showed a detailed overview on the WebRender. The WebRender is written in rust, and works in a display list fashion.
+
+### Lunch
+
+We visited the Cirmi, and it was delicious.
+
+### Free dicussion
+
+* SMART pointers
+* Memory allocator
+  * First this would be a wraper over the system's malloc, later on this will be changed to a new allocator
+* Record-replay mechanism
+* Revisited the last year promises
+* Buil-system improvements
+
