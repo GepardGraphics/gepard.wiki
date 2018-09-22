@@ -10,3 +10,4 @@ Welcome to the gepard wiki!
 * [Gepard Conference 2017 (GeCo2017)](https://github.com/GepardGraphics/gepard/wiki/Gepard-Conference-2017-(GeCo2017)) (_2017-09-16_)
   * [Memo](https://github.com/GepardGraphics/gepard/wiki/GeCo2017-Memo)
 * [Gepard Conference 2018 (GeCo2018)](https://github.com/GepardGraphics/gepard/wiki/Gepard-Conference-2018-(GeCo2018)) (_2018-09-22_)
+  * [Memo](https://github.com/GepardGraphics/gepard/wiki/GeCo2018-Memo)
