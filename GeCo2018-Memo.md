@@ -13,3 +13,5 @@ Attendees: _Dániel Bátyai_ ([dbatyai](https://github.com/dbatyai)), _Zsolt Bor
 * Scripts were refactored
 * The GL2D Path api works!
 * Awesome transformations (path only)
+* Image class overview
+* Image related functions is working on vulkan
