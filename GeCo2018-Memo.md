@@ -18,36 +18,40 @@ Attendees: _Dániel Bátyai_ ([dbatyai](https://github.com/dbatyai)), _Zsolt Bor
 * SPIR-V magic by @elecro
 * Planing
 
+---
+
 ### Discussion
-merge development branches
-separate apps build from lib
-findgepard cmake
-x11/xcb
-EGL extensions (debug)
-third party dependency build script with stampfile
-svg opening/reading in library (libsvgtiny?)
-disable log colors/log level/+log file with env variables
-make install
-clang format
-android build
-docker
-gitter badge -> freenode
-real life use case
 
-GLES2:
-  finish path api
-  image support
-  font support
+* merge development branches
+* separate apps build from lib
+* findgepard cmake
+* x11/xcb
+* EGL extensions (debug)
+* third party dependency build script with stampfile
+* svg opening/reading in library (libsvgtiny?)
+* disable log colors/log level/+log file with env variables
+* make install
+* clang format
+* android build
+* docker
+* gitter badge -> freenode
+* real life use case
 
-VULKAN:
-  javascript binding
-  transformations
-  clearRect
-  (clipping)
-  path
-  integrate kiln
+* GLES2:
+* finish path api
+* image support
+* font support
 
-update README:
+* VULKAN:
+* javascript binding
+* transformations
+* clearRect
+* (clipping)
+* path
+* integrate kiln 
+
+* update README:
+```
 1. Quick Start
   basic build and usage guide
 2. Building, build options
@@ -56,10 +60,11 @@ update README:
   environment variables
 4. Usage/embedding guide
   surfaces, examples
+```
+* add CONTRIBUTING.md
 
-add CONTRIBUTING.md
-
-Update source layout:
+* Update source layout:
+```
 apps
   CMakeLists.txt
 cmake
@@ -77,3 +82,4 @@ thirdparty
 tools
 README.md
 CONTRIBUTING.md
+```
